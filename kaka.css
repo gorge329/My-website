@@ -1,0 +1,82 @@
+body{
+    background-color: lawngreen;
+    padding:0%;
+}
+h1{
+    background-color: #d41010;
+    display: inline;
+    display: block;
+    width: max-content;
+    color: gray;
+    position: inherit;
+    padding-bottom: 1%;
+    animation-play-state: running;
+    animation-duration: unset;
+}
+h1{
+    display: inline-block;
+    font-size: 48px;
+    animation: slide 1.5s infinite alternate;
+}
+@keyframes slide{
+    from { transform: translateX(-20px);}
+    to { transform: translateX(0);}
+}
+}
+.hapa{
+    background-color: #d41010;
+    font-family: 'Times New Roman', Times, serif;
+    color: blue;
+    padding-left: 12px;
+    display: inline;
+
+}
+img{
+    margin: 10px;
+    border-radius: 100px;
+    padding-left: 0px;
+    border-image: fill;
+    image-resolution: 200px;
+    align-items: first left;
+    justify-content: left;
+    width: 100px;
+}
+.navibar{
+    display: block;
+    color: #d41010;
+}
+.sawa{
+    color: blueviolet;
+    text-decoration: solid;
+    padding-left: 0%;
+    display: inline;
+    margin: 0%;
+    display: ;
+    margin-top: 1px;
+    margin-left: 1px;
+
+}
+header{
+    text-shadow: #d41010;
+    text-decoration: double;
+    text-decoration-line: underline;
+    color: blue;
+}
+.vitu{
+    color: grays;
+    padding-left: 0%;
+    margin: 1px;
+    text-overflow: clip;
+    text-emphasis: inherit;
+}
+.ww{
+    color: gray;
+    text-decoration: solid;
+    align-content: space-arounds;
+}
+.q{
+    background-color: #d41010;
+    color: rgb(101, 101, 211);
+    font-size: 20;
+    display: inline;
+}
